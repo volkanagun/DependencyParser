@@ -1,1 +1,7 @@
 /resources/text/
+/resources/binary/
+/out/
+/log/
+/lib/
+/.agents/
+/.codex/
